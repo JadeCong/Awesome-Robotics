@@ -14,6 +14,8 @@
 
 ### (4) Humanoid Robot
 
+- [Botstest](https://botstest.com/)：机器人型号与具身智能资源导航，可查人形机器人分类、开发工具及学习路线。
+
 ### (5) Soft Robot
 
 ### (6) Tactile Sensor
